@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { asset } from "@/lib/asset";
 import { motion } from "framer-motion";
 import { COLOR_THEMES, FONT_MAP, ICON_MAP } from "@/lib/constants";
 import { Button } from "@/@shadcn/ui/components/ui/button";
@@ -93,7 +94,7 @@ export default function BrandGenerator() {
     <section className="relative  px-4 md:px-8 mb-20">
       <div className="max-w-5xl mx-auto relative">
         <Image
-          src={"/gradient-tool.png"}
+          src={asset("/gradient-tool.png")}
           height={1000}
           width={1000}
           alt="gradient"

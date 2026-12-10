@@ -10,6 +10,9 @@ const inter = Inter({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://ibii.dev"),
+  // Sub-pages override this in their own layout.js.
+  alternates: { canonical: "/vibecraft" },
   title: "VibeCraft - Design the Brand Identity Your Business Deserves",
   description:
     "Create beautiful, cohesive brand palettes in seconds with our AI-powered branding generator.",
@@ -17,7 +20,11 @@ export const metadata = {
     title: "VibeCraft - Design the Brand Identity Your Business Deserves",
     description:
       "Create beautiful, cohesive brand palettes in seconds with our AI-powered branding generator.",
-    images: "/opengraph.png",
+    url: "/vibecraft",
+    siteName: "VibeCraft",
+    type: "website",
+    // Metadata URLs don't get basePath, so the prefix is written out.
+    images: "/vibecraft/opengraph.png",
   },
   keywords: [
     "branding",

@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { asset } from "@/lib/asset";
 import Image from "next/image";
 
 const headshotImages = [
@@ -26,7 +27,7 @@ export default function Hero() {
             <div className="flex -space-x-3">
               {headshotImages.map((i) => (
                 <Image
-                  src={i}
+                  src={asset(i)}
                   key={`headshot_${i}`}
                   alt="reviews"
                   height={30}
@@ -75,7 +76,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
           >
             <Image
-              src="/line.png"
+              src={asset("/line.png")}
               height={50}
               width={200}
               alt="line under text"

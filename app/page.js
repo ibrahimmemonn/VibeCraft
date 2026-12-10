@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { asset } from "@/lib/asset";
 import Header from "@/components/sections/Header";
 import Hero from "@/components/sections/Hero";
 import BrandGenerator from "@/components/sections/BrandGenerator";
@@ -13,7 +14,7 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col ">
       <Image
-        src="/gradient.png"
+        src={asset("/gradient.png")}
         height={2500}
         width={2000}
         objectFit="cover"

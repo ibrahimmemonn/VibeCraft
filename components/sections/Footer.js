@@ -77,7 +77,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="https://github.com/yourusername/branding-ai-frontend"
+                  href="https://github.com/ibrahimmemonn/VibeCraft"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-gray-600 hover:text-gray-900"
@@ -136,7 +136,11 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm text-gray-500">
-            © 2025 VibeCraft. All rights reserved.
+            © 2025 VibeCraft. All rights reserved. Made by{" "}
+            <a href="https://ibii.dev" className="underline underline-offset-4 hover:text-gray-900">
+              Ibrahim Memon
+            </a>
+            .
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link
